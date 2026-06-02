@@ -1,0 +1,8 @@
+{
+  "name": "rodrigues-construction",
+  "version": "1.0.0",
+  "description": "Site web de Rodrigues Construction",
+  "scripts": {
+    "dev": "npx live-server --port=3001 ."
+  }
+}
